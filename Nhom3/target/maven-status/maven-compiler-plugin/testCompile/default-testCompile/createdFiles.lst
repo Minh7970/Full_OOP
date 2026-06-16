@@ -1,0 +1,4 @@
+com\elearning\service\CourseServiceTest.class
+com\elearning\service\EnrollmentServiceTest.class
+com\elearning\service\LessonServiceTest.class
+com\elearning\service\UserServiceTest.class
